@@ -9,6 +9,5 @@ services:
       jupyter trust app.ipynb &&
       voila app.ipynb --no-browser
       --Voila.ip=0.0.0.0 --Voila.port=$PORT
-      --Voila.tornado_settings="{'allow_origin':'*'}"
-      --MappingKernelManager.cull_idle_timeout=60
-      --ExecutePreprocessor.timeout=120
+      --VoilaConfiguration.enable_nbextensions=True
+      --Voila.tornado_settings="{'allow_origin':'*','disable_check_xsrf':True}"
